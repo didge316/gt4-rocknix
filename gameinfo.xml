@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+	<game>
+		<path>./GT4R.sh</path>
+		<name>Gran Turismo 4</name>
+		<desc>Polyphony Digital's 2004 PS2 racing classic, running natively through GT4 Revisited — GT4 reimplemented on GT3 Revisited's engine with a Vulkan renderer. 700+ cars, 60+ tracks, the full GT mode from licensing test beds to the Grand Finale, photo mode, at 60 fps and widescreen. Reads the CHD disc image directly. User-supplied disc image required.</desc>
+		<releasedate>20041228T000000</releasedate>
+		<developer>Polyphony Digital</developer>
+		<publisher>Sony Computer Entertainment</publisher>
+		<genre>Racing</genre>
+		<image>./gt4/cover.png</image>
+	</game>
+</gameList>

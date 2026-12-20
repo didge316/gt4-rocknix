@@ -1,0 +1,27 @@
+{
+    "version": 2,
+    "name": "GT4R.sh",
+    "items": [
+        "GT4R.sh",
+        "gt4"
+    ],
+    "items_opt": null,
+    "attr": {
+        "title": "Gran Turismo 4",
+        "desc": "Gran Turismo 4 (PS2, 2004) running natively on GT4 Revisited — GT4 reimplemented on GT3 Revisited's engine (C++20, SDL_GPU Vulkan renderer). 700+ cars, 60+ tracks, the full GT mode with licensing, events and B-spec, at 60 fps and widescreen. Reads the disc image directly (CHD, no extraction). The engine ships in the package; the disc image is user-supplied.",
+        "inst": "Ready to run once gt4/ holds your own Gran Turismo 4 disc image as gt4.chd (or .iso — CHD reads directly). Verify any dump with: gt4/gt4tool info gt4/gt4.chd.",
+        "genres": [
+            "racing"
+        ],
+        "porter": [
+            "didge316"
+        ],
+        "image": {},
+        "rtr": true,
+        "runtime": null,
+        "reqs": [],
+        "arch": [
+            "aarch64"
+        ]
+    }
+}

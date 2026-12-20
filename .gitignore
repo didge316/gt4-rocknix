@@ -1,0 +1,7 @@
+# Disc image + runtime state: user-supplied or created on device, never in git.
+gt4/gt4.chd
+gt4/*.iso
+gt4/data/
+gt4/log.txt
+gt4/controller_mappings.txt
+gt4/screenshots/
